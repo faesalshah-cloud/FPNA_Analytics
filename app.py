@@ -18,5 +18,6 @@ if metrics:
     if key=='rolling_forecast' and axis=='month':
         st.line_chart(df.pivot(index='month',columns='scenario',values=metrics[0]))
     else:
-        st.bar_chart(df.groupby(axis)[metrics].sum(min_count=1))
+        st.bar_chart(df.groupby(axis)[metrics].mean() if df[axis].duplicated().any() else df.set_index(axis)[metrics])
+        st.caption('Repeated axis values show arithmetic means; use the table for totals and weighted ratios.')
 st.download_button('Download analysis CSV',df.to_csv(index=False),key+'.csv','text/csv')
