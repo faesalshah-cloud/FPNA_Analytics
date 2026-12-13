@@ -1,9 +1,12 @@
 import streamlit as st
 from run import run
-st.set_page_config(page_title='FP&A Analytics',layout='wide')
-st.title('FP&A Analytics | Management decision support')
+st.set_page_config(page_title="FP&A Analytics Studio", layout="wide", initial_sidebar_state="expanded")
+st.title("FP&A Analytics Studio")
+st.sidebar.caption("Shah Finance Analytics | Portfolio demonstration")
+st.sidebar.markdown("[Source code](https://github.com/faesalshah-cloud/FPNA_Analytics)")
+st.sidebar.info("Synthetic data only. Not financial advice or a production client system.")
 st.caption('Synthetic business cases • INR • Illustrative assumptions')
-@st.cache_data
+@st.cache_data(max_entries=1, show_spinner='Preparing financial datasets...')
 def load():
     return run()
 results=load()
