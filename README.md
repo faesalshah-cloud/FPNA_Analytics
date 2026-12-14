@@ -1,7 +1,7 @@
 # FPNA_Analytics
 
 **Shah Faisal | Finance & Analytics**
-Real-world FP&amp;A analytics, financial forecasting, budgeting and business intelligence projects using Python, SQL and Streamlit.
+Illustrative FP&amp;A analytics, financial forecasting, budgeting and business intelligence projects using Python, SQL and Streamlit.
 
 
 # FP&A Analytics
